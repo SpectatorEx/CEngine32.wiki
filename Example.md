@@ -47,4 +47,3 @@ int main(void) {
 Output:
 
 ![code_example_a](https://github.com/SpectatorEx/CEngine32/assets/124715053/37a78f99-8647-467a-bd74-99df0bc3718d)
-
