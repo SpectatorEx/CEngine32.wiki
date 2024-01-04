@@ -4,7 +4,7 @@ The library provides the ability to display an error description on the screen u
 Example:
 ```c
 
-console_cursor_pos(-1, -1)
+console_cursor_pos(-1, -1);
 console_print_error(GetLastError());
 
 ```
